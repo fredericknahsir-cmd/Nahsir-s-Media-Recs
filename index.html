@@ -8,14 +8,29 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Entertainment Recommedations</h1>
-        <nav>
-            <button onclick="filterMedia('all')">ALL</button>
-            <button onclick="filterMedia('game')">Games</button>
-            <button onclick="filterMedia('movie')">Movies</button>
-            <button onclick="filterMedia('show')">TV Shows</button>
-        </nav>
+    <header class="site-header">
+        <div class="masthead">
+            <div>
+                <p class="eyebrow">Nahsir's personal archive</p>
+                <h1>Worth <em>watching.</em><br>Worth <em>playing.</em></h1>
+            </div>
+            <div class="collection-mark" aria-hidden="true">
+                <span>NR</span>
+                <small>Vol. 01</small>
+            </div>
+        </div>
+        <div class="control-bar">
+            <nav class="filter-nav" aria-label="Filter recommendations">
+                <button class="active" data-filter="all" onclick="filterMedia('all')">All <span class="filter-count"></span></button>
+                <button data-filter="game" onclick="filterMedia('game')">Games <span class="filter-count"></span></button>
+                <button data-filter="movie" onclick="filterMedia('movie')">Movies <span class="filter-count"></span></button>
+                <button data-filter="show" onclick="filterMedia('show')">TV <span class="filter-count"></span></button>
+            </nav>
+            <label class="search" for="media-search">
+                <span aria-hidden="true">⌕</span>
+                <input id="media-search" type="search" placeholder="Search the archive" autocomplete="off">
+            </label>
+        </div>
     </header>
 
     <main class="grid-container">
